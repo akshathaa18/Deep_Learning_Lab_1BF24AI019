@@ -1,0 +1,14 @@
+{
+    "experiment": "RNN Numerical Gradient Verification",
+    "method": "Central Finite Difference",
+    "epsilon": 1e-05,
+    "relative_errors": {
+        "Wxh": 2.1548066822606274e-10,
+        "Whh": 5.903002525986207e-10,
+        "Why": 1.303681195576751e-10,
+        "bh": 9.282375816458346e-11,
+        "by": 8.915535846936617e-12
+    },
+    "maximum_relative_error": 5.903002525986207e-10,
+    "passed": true
+}

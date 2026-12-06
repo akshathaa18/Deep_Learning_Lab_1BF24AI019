@@ -1,0 +1,7 @@
+{
+    "model": "NumPy RNN with BPTT",
+    "training_samples": 800,
+    "testing_samples": 200,
+    "epochs": 40,
+    "test_accuracy": 78.0
+}

@@ -1,0 +1,12 @@
+{
+    "model": "Character-Word Feature Fusion CNN",
+    "word_vocabulary_size": 20002,
+    "character_vocabulary_size": 39,
+    "kernel_sizes": [
+        3,
+        4,
+        5
+    ],
+    "test_accuracy": 90.93,
+    "epochs": 5
+}

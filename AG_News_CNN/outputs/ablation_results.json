@@ -1,0 +1,16 @@
+{
+    "experiment": "AG News Character-Word Ablation Study",
+    "epochs": 5,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "kernel_sizes": [
+        3,
+        4,
+        5
+    ],
+    "test_accuracy": {
+        "Word Only": 91.04,
+        "Character Only": 86.89,
+        "Word + Character": 91.33
+    }
+}

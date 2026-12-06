@@ -1,0 +1,10 @@
+{
+    "model": "Multi-Kernel 1D CNN",
+    "kernel_sizes": [
+        3,
+        4,
+        5
+    ],
+    "test_accuracy": 91.12,
+    "epochs": 5
+}

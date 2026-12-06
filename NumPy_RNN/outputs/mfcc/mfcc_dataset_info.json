@@ -1,0 +1,30 @@
+{
+    "dataset": "Free Spoken Digit Dataset",
+    "total_recordings": 3000,
+    "failed_recordings": 0,
+    "number_of_classes": 10,
+    "classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+    ],
+    "sample_rate": 16000,
+    "mfcc_coefficients": 13,
+    "maximum_sequence_length": 229,
+    "feature_shape": [
+        3000,
+        229,
+        13
+    ],
+    "training_samples": 2400,
+    "testing_samples": 600,
+    "split_method": "Stratified random 80/20 split",
+    "failed_files": []
+}

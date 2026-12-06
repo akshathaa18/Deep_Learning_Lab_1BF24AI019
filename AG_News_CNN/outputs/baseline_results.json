@@ -1,0 +1,6 @@
+{
+    "model": "Mean-Pooled Embedding Baseline",
+    "test_accuracy": 91.09,
+    "epochs": 5,
+    "vocabulary_size": 20002
+}

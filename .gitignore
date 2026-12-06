@@ -1,0 +1,20 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# AG News downloaded and processed datasets
+AG_News_CNN/dataset/
+
+# Trained model checkpoints
+AG_News_CNN/models/
+
+# Spoken digit source dataset
+NumPy_RNN/dataset/
+
+# Large generated MFCC feature archive
+NumPy_RNN/outputs/mfcc/spoken_digits_mfcc.npz
+
+# Nested Git repositories
+**/.git/
